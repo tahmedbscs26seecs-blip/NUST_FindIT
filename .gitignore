@@ -1,0 +1,7 @@
+test_storage
+*.exe
+*.o
+*.tmp
+test_items.txt
+test_claims.txt
+.DS_Store
