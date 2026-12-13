@@ -5,3 +5,4 @@ test_storage
 test_items.txt
 test_claims.txt
 .DS_Store
+build-gui/
